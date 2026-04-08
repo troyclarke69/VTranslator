@@ -18,3 +18,5 @@ A Python Streamlit web app for language translation using Gemini AI, with verifi
 Select source and target languages, enter text, and click Translate to see the translation and verification.
 
 No data persistence.
+
+Hooked to Github.
